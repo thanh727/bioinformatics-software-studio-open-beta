@@ -1,0 +1,23 @@
+# Local and generated artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+*.log
+
+# Local development data, secrets, and research outputs
+.env
+.env.*
+!.env.example
+.secrets/
+research-data/
+datasets/
+results/
+.checkpoints/
